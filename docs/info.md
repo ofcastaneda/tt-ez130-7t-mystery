@@ -9,9 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-This is a custom-GDS design using a preliminary version of the EZ130 7T library from ETH Zurich. The specific design to be implemented remains yet to be a mystery; we will let you know once it is fixed!
+This is a custom-GDS design using a preliminary version of the EZ130 7T library from ETH Zurich. It implements a 32-bit multiplier, whose 64-bit output is divided into continuous 8-bit chunks. These eight 8-bit chunks are added together into an 11-bit word that is offered at the output.
 
 ## How to test
 
-Coming soon once the mystery is revealed!
+Coming soon!
 
+## External hardware
+
+None.
